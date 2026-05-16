@@ -24,7 +24,7 @@ colorized output, protocol decoding, payload inspection, and statistics.
 
 ```bash
 pip install scapy          # recommended — full protocol support
-# OR run with raw sockets (Linux, no extra packages, but IP-layer only)
+
 ```
 
 > **Root required** — packet capture needs elevated privileges on all OSes.
